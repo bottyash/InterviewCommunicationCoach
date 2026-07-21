@@ -1,0 +1,13 @@
+streamlit
+ollama
+pydantic
+pandas
+faster-whisper
+
+# Cascaded voice mode (Whisper + LLM + Piper)
+audio-recorder-streamlit
+piper-tts
+
+# Native speech-to-speech mode (Moshi) - install ONE of these:
+# On Mac (Apple Silicon):   pip install moshi_mlx
+# On CUDA GPU (e.g. 3050):  pip install moshi
